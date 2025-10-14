@@ -5,9 +5,9 @@ Gem::Specification.new do |spec|
   spec.version     = TinyAddress::VERSION
   spec.authors     = [ "Enow Mbi" ]
   spec.email       = [ "benowmbi@yahoo.com" ]
-  spec.homepage    = "TODO"
-  spec.summary     = "TODO: Summary of TinyAddress."
-  spec.description = "TODO: Description of TinyAddress."
+  spec.homepage    = "https://github.com/enowmbi/tiny_address"
+  spec.summary     = "An abstraction layer to help deal with address in an application"
+  spec.description = "An abstraction layer to help deal with address in an application"
   spec.license     = "MIT"
 
   # Prevent pushing this gem to RubyGems.org. To allow pushes either set the "allowed_push_host"
